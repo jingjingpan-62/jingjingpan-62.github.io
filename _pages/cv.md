@@ -10,4 +10,4 @@ redirect_from:
 {% include base_path %}
 
 
-You can access my CV from [here](http://jp2555.github.io/files/cv_may_2026.pdf)
+You can access my CV from [here](http://jingjingpan-62.github.io/files/cv_may_2026.pdf)
